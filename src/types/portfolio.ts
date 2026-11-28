@@ -44,3 +44,10 @@ export interface SocialLinkItem {
   handle: string;
   href: string;
 }
+
+export interface WishMessage {
+  id: string;
+  label: string;
+  text: string;
+  source: string;
+}
